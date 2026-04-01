@@ -5,8 +5,12 @@
   ],
   "mcp": {
     "svelte": {
-      "type": "remote",
-      "url": "https://mcp.svelte.dev/mcp"
+      "type": "local",
+      "command": [
+        "bunx",
+        "-y",
+        "@sveltejs/mcp"
+      ]
     }
   }
 }
